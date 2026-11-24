@@ -49,7 +49,7 @@ const techs = [
 ] as const;
 
 const contacts = [
-  ["E-mail", "mailto:contato@gustavodonadei.dev"],
+  ["E-mail", "mailto:gu1203.doman@gmail.com"],
   ["GitHub", "https://github.com/"],
   ["LinkedIn", "https://linkedin.com/"],
 ] as const;
