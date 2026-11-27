@@ -1,0 +1,2 @@
+- [x] Mais animação (revelar ao rolar, brilho do cursor, formas em movimento)
+- [ ] Imagens dos projetos (aguardando prints do usuário)

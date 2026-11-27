@@ -44,9 +44,27 @@ const contacts = [
 
 const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Responsividade", "Usabilidade", "Detalhe"];
 
+function setup(node: HTMLDivElement | null) {
+  if (!node) return;
+  const io = new IntersectionObserver(
+    (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in")),
+    { threshold: 0.15 },
+  );
+  node.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  const move = (e: PointerEvent) => {
+    node.style.setProperty("--mx", `${e.clientX}px`);
+    node.style.setProperty("--my", `${e.clientY}px`);
+  };
+  window.addEventListener("pointermove", move);
+  return () => { io.disconnect(); window.removeEventListener("pointermove", move); };
+}
+
 function Index() {
   return (
-    <>
+    <div ref={setup} className="relative overflow-x-clip">
+      <div className="cursor-glow" aria-hidden />
+      <div className="blob blob-a" aria-hidden />
+      <div className="blob blob-b" aria-hidden />
       <div className="progress" />
       <div id="inicio" className="mx-auto max-w-6xl px-5 sm:px-8">
         <header className="anim-down sticky top-0 z-50 -mx-5 flex items-center justify-between border-b bg-background/80 px-5 py-4 backdrop-blur-md sm:-mx-8 sm:px-8">
@@ -59,7 +77,14 @@ function Index() {
           </nav>
         </header>
 
-        <section className="flex min-h-[78vh] flex-col justify-center py-16">
+        <section className="relative flex min-h-[78vh] flex-col justify-center py-16">
+          <div className="spin-badge absolute right-0 top-24 hidden h-32 w-32 lg:block" aria-hidden>
+            <svg viewBox="0 0 100 100" className="h-full w-full">
+              <defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
+              <text className="fill-current font-mono text-[9px] uppercase tracking-[0.3em]"><textPath href="#c">front-end · design · código · </textPath></text>
+            </svg>
+            <span className="absolute inset-0 flex items-center justify-center text-2xl text-primary">✦</span>
+          </div>
           <p className="anim-up flex items-center gap-2 font-mono text-xs text-muted-foreground">
             <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-primary" /> Disponível para projetos · São Paulo, BR
           </p>
@@ -114,8 +139,15 @@ function Index() {
           <ul className="border-t">
             {projects.map((p) => (
               <li key={p.n} className="reveal">
-                <a href="#projetos" className="row group grid grid-cols-[auto_1fr_auto] items-center gap-6 border-b py-8">
+                <a href="#projetos" className="row group grid grid-cols-[auto_1fr_auto] items-center gap-6 border-b py-8 md:grid-cols-[auto_220px_1fr_auto]">
                   <span className="font-mono text-xs text-muted-foreground">{p.n}</span>
+                  <div className="shot col-span-3 aspect-[16/10] overflow-hidden rounded-md border bg-secondary md:col-span-1">
+                    <div className="flex h-full flex-col p-3 transition-transform duration-700 group-hover:scale-110">
+                      <div className="flex gap-1">{[0, 1, 2].map((i) => <span key={i} className="h-1.5 w-1.5 rounded-full bg-muted-foreground" />)}</div>
+                      <div className="mt-3 h-2 w-1/2 rounded bg-primary" />
+                      <div className="mt-2 grid flex-1 grid-cols-3 gap-1.5">{[0, 1, 2].map((i) => <div key={i} className="rounded bg-accent" />)}</div>
+                    </div>
+                  </div>
                   <div>
                     <h3 className="text-2xl font-medium transition-transform duration-500 group-hover:translate-x-3 sm:text-4xl">{p.title}</h3>
                     <p className="mt-2 text-sm text-muted-foreground">{p.desc} <span className="ml-2 font-mono text-xs">{p.tags}</span></p>
@@ -166,6 +198,6 @@ function Index() {
           </div>
         </footer>
       </div>
-    </>
+    </div>
   );
 }
