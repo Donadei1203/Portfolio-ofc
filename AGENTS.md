@@ -32,3 +32,4 @@ use the editor.
 ## Project rules
 
 - This app is front-end only: a single static portfolio page. Keep it that way — no `src/server.ts`, no `src/start.ts`, no hooks, no server functions, no database, and no UI component library. Add backend or extra tooling only if the user explicitly asks for it.
+- Import downloaded project screenshots through CDN asset JSON pointers to keep binary media out of the repository.

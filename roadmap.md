@@ -1,2 +1,3 @@
 - [x] Mais animação (revelar ao rolar, brilho do cursor, formas em movimento)
-- [ ] Imagens dos projetos (aguardando prints do usuário)
+- [x] Imagem real e link do projeto Daniel Caesar
+- [ ] Imagens dos demais projetos (aguardando links ou prints do usuário)
