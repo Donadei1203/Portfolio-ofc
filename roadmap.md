@@ -1,3 +1,4 @@
 - [x] Mais animação (revelar ao rolar, brilho do cursor, formas em movimento)
 - [x] Imagem real e link do projeto Daniel Caesar
-- [ ] Imagens dos demais projetos (aguardando links ou prints do usuário)
+- [x] Texto do portfólio alinhado ao perfil real (resolver problemas + banco de dados)
+- [ ] Imagens dos demais projetos (aguardando prints do usuário)

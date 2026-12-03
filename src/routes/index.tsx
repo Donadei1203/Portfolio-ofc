@@ -6,9 +6,9 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Gustavo Donadei — Desenvolvedor front-end" },
-      { name: "description", content: "Portfólio de Gustavo Donadei: interfaces web com atenção ao design, usabilidade e detalhes." },
+      { name: "description", content: "Portfólio de Gustavo Donadei: desenvolvedor front-end que cria soluções para problemas, com interfaces web e banco de dados." },
       { property: "og:title", content: "Gustavo Donadei — Desenvolvedor front-end" },
-      { property: "og:description", content: "Interfaces web com atenção ao design, usabilidade e detalhes." },
+      { property: "og:description", content: "Soluções para problemas reais: interfaces web, front-end e banco de dados." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -35,6 +35,7 @@ const techs = [
   ["JavaScript", "Interatividade e lógica no navegador."],
   ["TypeScript", "Código tipado e mais organizado."],
   ["React", "Interfaces pensadas em componentes."],
+  ["SQL", "Dados em MySQL e PostgreSQL."],
 ] as const;
 
 const contacts = [
@@ -43,7 +44,7 @@ const contacts = [
   ["LinkedIn", "https://linkedin.com/"],
 ] as const;
 
-const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Responsividade", "Usabilidade", "Detalhe"];
+const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "SQL", "MySQL", "PostgreSQL", "Resolução de problemas"];
 
 function setup(node: HTMLDivElement | null) {
   if (!node) return;
@@ -82,7 +83,7 @@ function Index() {
           <div className="spin-badge absolute right-0 top-24 hidden h-32 w-32 lg:block" aria-hidden>
             <svg viewBox="0 0 100 100" className="h-full w-full">
               <defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
-              <text className="fill-current font-mono text-[9px] uppercase tracking-[0.3em]"><textPath href="#c">front-end · design · código · </textPath></text>
+              <text className="fill-current font-mono text-[9px] uppercase tracking-[0.3em]"><textPath href="#c">front-end · dados · código · </textPath></text>
             </svg>
             <span className="absolute inset-0 flex items-center justify-center text-2xl text-primary">✦</span>
           </div>
@@ -95,7 +96,7 @@ function Index() {
           </h1>
           <div className="anim-up d4 mt-10 grid gap-8 border-t pt-6 sm:grid-cols-[1fr_auto] sm:items-end">
             <p className="max-w-md text-lg text-muted-foreground">
-              Desenvolvedor front-end. Construo interfaces para a web com cuidado no design, na usabilidade e em cada detalhe.
+              Desenvolvedor front-end. Gosto de resolver problemas: interfaces claras no navegador e dados bem organizados por trás.
             </p>
             <a href="#projetos" className="btn-fill group inline-flex w-fit items-center gap-3 rounded-full border px-6 py-3 text-sm">
               Ver projetos <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" />
@@ -119,10 +120,10 @@ function Index() {
           <p className="reveal font-mono text-xs text-muted-foreground">(01) Sobre</p>
           <div>
             <p className="reveal text-2xl leading-snug sm:text-4xl">
-              Sou estudante e desenvolvedor front-end. Uso <span className="text-primary">HTML, CSS, JavaScript, TypeScript e React</span> para unir estrutura, estilo e interatividade em experiências claras.
+              Sou estudante e desenvolvedor front-end. Uso <span className="text-primary">HTML, CSS, JavaScript, TypeScript e React</span> para construir interfaces claras, e <span className="text-primary">SQL, MySQL e PostgreSQL</span> para organizar os dados por trás delas.
             </p>
             <div className="reveal mt-12 grid grid-cols-3 gap-6 border-t pt-6">
-              {[["5", "tecnologias"], ["3", "projetos"], ["100%", "dedicação"]].map(([v, l]) => (
+              {[["6", "tecnologias"], ["3", "projetos"], ["2", "bancos de dados"]].map(([v, l]) => (
                 <div key={l}>
                   <p className="text-3xl font-medium sm:text-5xl">{v}</p>
                   <p className="mt-1 text-xs text-muted-foreground">{l}</p>
@@ -174,7 +175,7 @@ function Index() {
             <h2 className="text-4xl font-medium tracking-tight sm:text-6xl">Stack</h2>
             <p className="font-mono text-xs text-muted-foreground">(03)</p>
           </div>
-          <div className="grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2 lg:grid-cols-3">
             {techs.map(([name, desc], i) => (
               <div key={name} className="tech reveal bg-background p-6" style={{ animationDelay: `${i * 60}ms` }}>
                 <p className="font-mono text-xs text-muted-foreground">0{i + 1}</p>
