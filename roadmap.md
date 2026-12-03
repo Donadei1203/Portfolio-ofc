@@ -1,4 +1,6 @@
 - [x] Mais animação (revelar ao rolar, brilho do cursor, formas em movimento)
 - [x] Imagem real e link do projeto Daniel Caesar
 - [x] Texto do portfólio alinhado ao perfil real (resolver problemas + banco de dados)
-- [ ] Imagens dos demais projetos (aguardando prints do usuário)
+- [x] Imagens dos demais projetos (AAPM e PulsePC)
+- [ ] Links do AAPM e do PulsePC (usuário ainda não passou)
+- [ ] GitHub e LinkedIn reais no rodapé

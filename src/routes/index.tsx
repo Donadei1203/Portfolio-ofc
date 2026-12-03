@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, ArrowUp } from "lucide-react";
 import danielCaesarImage from "../assets/daniel-caesar.webp.asset.json";
+import aapmImage from "../assets/aapm-gerenciamento.png.asset.json";
+import pulsePcImage from "../assets/pulsepc-monitor.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,8 +27,8 @@ const nav = [
 
 const projects = [
   { n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026", href: "https://donadei1203.github.io/DC/", image: danielCaesarImage.url },
-  { n: "02", title: "Catálogo digital", desc: "Uma vitrine simples, fluida e responsiva.", tags: "HTML · CSS · JavaScript", year: "2026", href: "#projetos", image: null },
-  { n: "03", title: "Organizador de tarefas", desc: "Mais foco no que precisa acontecer.", tags: "React · CSS", year: "2025", href: "#projetos", image: null },
+  { n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026", href: "#projetos", image: aapmImage.url },
+  { n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026", href: "#projetos", image: pulsePcImage.url },
 ] as const;
 
 const techs = [
@@ -141,11 +143,11 @@ function Index() {
           <ul className="border-t">
             {projects.map((p) => (
               <li key={p.n} className="reveal">
-                <a href={p.href} target={p.image ? "_blank" : undefined} rel={p.image ? "noopener noreferrer" : undefined} className="row group grid grid-cols-[auto_1fr_auto] items-center gap-6 border-b py-8 md:grid-cols-[auto_220px_1fr_auto]">
+                <a href={p.href} target={p.href.startsWith("http") ? "_blank" : undefined} rel={p.href.startsWith("http") ? "noopener noreferrer" : undefined} className="row group grid grid-cols-[auto_1fr_auto] items-center gap-6 border-b py-8 md:grid-cols-[auto_220px_1fr_auto]">
                   <span className="font-mono text-xs text-muted-foreground">{p.n}</span>
                   <div className="shot col-span-3 aspect-[16/10] overflow-hidden rounded-md border bg-secondary md:col-span-1">
                     {p.image ? (
-                      <img src={p.image} alt="Captura do projeto Daniel Caesar, com o retrato do artista e o título do site" width={1280} height={800} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                      <img src={p.image} alt={`Captura do projeto ${p.title}`} width={1280} height={800} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
                     ) : (
                     <div className="flex h-full flex-col p-3 transition-transform duration-700 group-hover:scale-110">
                       <div className="flex gap-1">{[0, 1, 2].map((i) => <span key={i} className="h-1.5 w-1.5 rounded-full bg-muted-foreground" />)}</div>
