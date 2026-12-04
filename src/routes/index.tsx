@@ -27,7 +27,7 @@ const nav = [
 
 const projects = [
   { n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026", href: "https://donadei1203.github.io/DC/", image: danielCaesarImage },
-  { n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026", href: "#projetos", image: aapmImage },
+  { n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026", href: "https://github.com/Donadei1203/TCC_AAPM26.git", image: aapmImage },
   { n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026", href: "#projetos", image: pulsePcImage },
 ] as const;
 
