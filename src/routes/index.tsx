@@ -67,7 +67,7 @@ const softSkills = [
 
 const hardSkills = ["Aptidão com programação", "Exatas", "Inglês"] as const;
 
-const tools = ["Trello", "Pacote Office", "Google Notebook", "Google Coop", "Blender"] as const;
+const tools = ["Trello", "Pacote Office", "Google NotebookLM", "Google Colab", "Blender"] as const;
 
 const about = [
   "Tenho interesse em desenvolvimento web, programação e Internet das Coisas (IoT).",
