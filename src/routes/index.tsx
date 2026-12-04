@@ -7,10 +7,10 @@ import pulsePcImage from "../assets/pulsepc.png";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Gustavo Donadei — Desenvolvedor front-end" },
-      { name: "description", content: "Portfólio de Gustavo Donadei: desenvolvedor front-end que cria soluções para problemas, com interfaces web e banco de dados." },
-      { property: "og:title", content: "Gustavo Donadei — Desenvolvedor front-end" },
-      { property: "og:description", content: "Soluções para problemas reais: interfaces web, front-end e banco de dados." },
+      { title: "Gustavo Donadei — Estudante de tecnologia e desenvolvimento de sistemas" },
+      { name: "description", content: "Portfólio de Gustavo Donadei, 17 anos, de Mogi das Cruzes: desenvolvimento web, front-end, banco de dados e IoT." },
+      { property: "og:title", content: "Gustavo Donadei — Estudante de tecnologia e desenvolvimento de sistemas" },
+      { property: "og:description", content: "Projetos práticos: front-end, SQL, MySQL, PostgreSQL e IoT." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -31,13 +31,41 @@ const projects = [
   { n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026", href: "#projetos", image: pulsePcImage },
 ] as const;
 
-const techs = [
-  ["HTML", "Estrutura semântica e acessível."],
-  ["CSS", "Layouts responsivos e animações."],
-  ["JavaScript", "Interatividade e lógica no navegador."],
-  ["TypeScript", "Código tipado e mais organizado."],
-  ["React", "Interfaces pensadas em componentes."],
-  ["SQL", "Dados em MySQL e PostgreSQL."],
+const strong = [
+  ["HTML", "Estrutura semântica e acessível.", 5],
+  ["CSS", "Layouts responsivos e animações.", 5],
+  ["SQL", "A base para consultar e organizar dados.", 5],
+  ["JavaScript", "Lógica e interatividade no navegador.", 4],
+  ["TypeScript", "Código tipado e mais organizado.", 4],
+  ["React", "Interfaces pensadas em componentes.", 4],
+  ["MySQL", "Consultas, joins e modelagem no dia a dia.", 4],
+  ["PostgreSQL", "Relacionamentos, índices e dados confiáveis.", 4],
+  ["Node.js", "Servidor em JavaScript, do script à API.", 3],
+  ["Vite", "Ambiente de dev rápido, build sem fricção.", 3],
+  ["Python", "Automação, scripts e dados.", 3],
+] as const;
+
+const learning = [
+  ["Arduino", "Protótipos e eletrônica para IoT.", 2],
+  ["Angular", "Estrutura de aplicação em desenvolvimento.", 2],
+  ["PHP", "Noções de servidor e integração com banco.", 2],
+] as const;
+
+const known = ["Python", "JavaScript", "HTML", "CSS", "SQL", "MySQL", "PostgreSQL", "Angular", "TypeScript", "Vite", "Express", "Node.js", "Arduino"];
+
+const about = [
+  "Tenho interesse em desenvolvimento web, programação e Internet das Coisas (IoT).",
+  "Estou desenvolvendo minhas habilidades em programação.",
+  "Tenho interesse em desenvolvimento de sites e aplicações web.",
+  "Gosto de trabalhar com projetos práticos e resolver problemas por meio da tecnologia.",
+  "Meu objetivo é continuar evoluindo como desenvolvedor e construir projetos cada vez melhores, principalmente na parte técnica.",
+] as const;
+
+const facts = [
+  ["idade", "17 anos (2009)"],
+  ["de", "Mogi das Cruzes, SP"],
+  ["estudando", "tecnologia e desenvolvimento de sistemas"],
+  ["interesse", "desenvolvimento web, programação e IoT"],
 ] as const;
 
 const contacts = [
@@ -46,7 +74,7 @@ const contacts = [
   ["LinkedIn", "www.linkedin.com/in/gustavo-d-8083053b0"],
 ] as const;
 
-const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "SQL", "MySQL", "PostgreSQL", "Resolução de problemas"];
+const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js", "Python", "SQL", "MySQL", "PostgreSQL", "Vite", "Express", "Angular", "Arduino", "IoT"];
 
 function setup(node: HTMLDivElement | null) {
   if (!node) return;
@@ -61,6 +89,14 @@ function setup(node: HTMLDivElement | null) {
   };
   window.addEventListener("pointermove", move);
   return () => { io.disconnect(); window.removeEventListener("pointermove", move); };
+}
+
+function Meter({ level }: { level: number }) {
+  return (
+    <span className="meter" role="img" aria-label={`nível ${level} de 5`}>
+      {[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= level ? "on" : ""} />)}
+    </span>
+  );
 }
 
 function Index() {
@@ -85,21 +121,24 @@ function Index() {
           <div className="spin-badge absolute right-0 top-24 hidden h-32 w-32 lg:block" aria-hidden>
             <svg viewBox="0 0 100 100" className="h-full w-full">
               <defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
-              <text className="fill-current font-mono text-[9px] uppercase tracking-[0.3em]"><textPath href="#c">front-end · dados · código · </textPath></text>
+              <text className="fill-current font-mono text-[9px] uppercase tracking-[0.3em]"><textPath href="#c">web · dados · iot · código · </textPath></text>
             </svg>
             <span className="absolute inset-0 flex items-center justify-center text-2xl text-primary">✦</span>
           </div>
           <p className="anim-up flex items-center gap-2 font-mono text-xs text-muted-foreground">
-            <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-primary" /> Disponível para projetos · São Paulo, BR
+            <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-primary" /> Disponível para projetos · Mogi das Cruzes, BR
           </p>
           <h1 className="mt-8 text-[13vw] font-medium leading-[0.9] tracking-tighter sm:text-8xl lg:text-[9rem]">
             <span className="line"><span className="d1">Gustavo</span></span>
             <span className="line"><span className="d2 text-muted-foreground">Donadei<span className="text-primary">.</span></span></span>
           </h1>
           <div className="anim-up d4 mt-10 grid gap-8 border-t pt-6 sm:grid-cols-[1fr_auto] sm:items-end">
-            <p className="max-w-md text-lg text-muted-foreground">
-              Desenvolvedor front-end. Gosto de resolver problemas: interfaces claras no navegador e dados bem organizados por trás.
-            </p>
+            <div>
+              <p className="font-mono text-xs text-primary">estudante de tecnologia e desenvolvimento de sistemas</p>
+              <p className="mt-3 max-w-md text-lg text-muted-foreground">
+                Gosto de resolver problemas: interfaces claras no navegador, dados bem organizados por trás e, quando dá, um dispositivo conectado no meio.
+              </p>
+            </div>
             <a href="#projetos" className="btn-fill group inline-flex w-fit items-center gap-3 rounded-full border px-6 py-3 text-sm">
               Ver projetos <ArrowUpRight className="h-4 w-4 transition group-hover:rotate-45" />
             </a>
@@ -119,13 +158,31 @@ function Index() {
 
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <section id="sobre" className="grid gap-10 py-28 md:grid-cols-[1fr_2fr]">
-          <p className="reveal font-mono text-xs text-muted-foreground">(01) Sobre</p>
+          <div className="reveal">
+            <p className="font-mono text-xs text-muted-foreground">(01) Sobre mim</p>
+            <dl className="mt-8 border-t pt-6">
+              {facts.map(([k, v]) => (
+                <div key={k} className="border-b py-3 last:border-b-0">
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">{k}</dt>
+                  <dd className="mt-1 text-sm">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
           <div>
             <p className="reveal text-2xl leading-snug sm:text-4xl">
-              Sou estudante e desenvolvedor front-end. Uso <span className="text-primary">HTML, CSS, JavaScript, TypeScript e React</span> para construir interfaces claras, e <span className="text-primary">SQL, MySQL e PostgreSQL</span> para organizar os dados por trás delas.
+              Tenho <span className="text-primary">17 anos</span> e sou de <span className="text-primary">Mogi das Cruzes</span>. Desde criança tenho contato com tecnologia — <span className="text-primary">computadores, celulares e videogames</span> — e hoje gosto de solucionar problemas com minha habilidade com programação.
             </p>
+            <ul className="reveal mt-12 border-t">
+              {about.map((line, i) => (
+                <li key={line} className="about-row flex gap-4 border-b py-4">
+                  <span className="font-mono text-xs text-muted-foreground">0{i + 1}</span>
+                  <p className="text-sm text-muted-foreground transition-colors hover:text-foreground sm:text-base">{line}</p>
+                </li>
+              ))}
+            </ul>
             <div className="reveal mt-12 grid grid-cols-3 gap-6 border-t pt-6">
-              {[["6", "tecnologias"], ["3", "projetos"], ["2", "bancos de dados"]].map(([v, l]) => (
+              {[["17", "anos"], ["13", "tecnologias"], ["3", "projetos"]].map(([v, l]) => (
                 <div key={l}>
                   <p className="text-3xl font-medium sm:text-5xl">{v}</p>
                   <p className="mt-1 text-xs text-muted-foreground">{l}</p>
@@ -177,14 +234,39 @@ function Index() {
             <h2 className="text-4xl font-medium tracking-tight sm:text-6xl">Stack</h2>
             <p className="font-mono text-xs text-muted-foreground">(03)</p>
           </div>
-          <div className="grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2 lg:grid-cols-3">
-            {techs.map(([name, desc], i) => (
-              <div key={name} className="tech reveal bg-background p-6" style={{ animationDelay: `${i * 60}ms` }}>
-                <p className="font-mono text-xs text-muted-foreground">0{i + 1}</p>
+
+          <p className="reveal tier">Mais habilidades <span className="font-mono text-xs">{strong.length}</span></p>
+          <div className="mt-6 grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-2 lg:grid-cols-3">
+            {strong.map(([name, desc, lvl], i) => (
+              <div key={name} className="tech reveal bg-background p-6" style={{ transitionDelay: `${(i % 3) * 80}ms` }}>
+                <div className="flex items-center justify-between">
+                  <p className="font-mono text-xs text-muted-foreground">0{i + 1}</p>
+                  <Meter level={lvl} />
+                </div>
                 <h3 className="mt-10 text-xl font-medium">{name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{desc}</p>
               </div>
             ))}
+          </div>
+
+          <p className="reveal tier mt-16">Menos habilidades <span className="font-mono text-xs">{learning.length}</span></p>
+          <div className="mt-6 grid gap-4 sm:grid-cols-3">
+            {learning.map(([name, desc, lvl]) => (
+              <div key={name} className="tech reveal rounded-lg border border-dashed bg-background p-5">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-lg font-medium">{name}</h3>
+                  <Meter level={lvl} />
+                </div>
+                <p className="mt-2 text-sm text-muted-foreground">{desc}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="reveal mt-12 border-t pt-6">
+            <p className="tier">Conhecimento</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {known.map((k) => <span key={k} className="tag">{k}</span>)}
+            </div>
           </div>
         </section>
 
