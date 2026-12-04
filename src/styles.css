@@ -130,6 +130,10 @@ body { background-image: none; }
 .tag:hover { color: var(--color-primary); border-color: var(--color-primary); }
 .about-row { transition: background-color .35s; }
 .about-row:hover { background-color: var(--color-secondary); }
+.skill-row { transition: background-color .35s; }
+.skill-row:hover { background-color: var(--color-secondary); }
+.skill-row p { transition: transform .5s cubic-bezier(.7,0,.2,1), color .35s; }
+.skill-row:hover p { transform: translateX(10px); color: var(--color-primary); }
 @keyframes drift { 0%,100% { transform: translate(0,0) scale(1); } 33% { transform: translate(8vw,6vh) scale(1.15); } 66% { transform: translate(-6vw,10vh) scale(.9); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 .blob { position: absolute; z-index: -1; width: 40vw; height: 40vw; border-radius: 50%; filter: blur(90px); opacity: .35; pointer-events: none; animation: drift 18s ease-in-out infinite; }

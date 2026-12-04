@@ -3,5 +3,6 @@
 - [x] Texto do portfólio alinhado ao perfil real (resolver problemas + banco de dados)
 - [x] Imagens dos demais projetos (AAPM e PulsePC)
 - [x] Sobre mim pessoal (17 anos, Mogi das Cruzes, infância com tecnologia) + stack com níveis
+- [x] Soft skills e hard skills
 - [ ] Links do AAPM e do PulsePC (usuário ainda não passou)
 - [ ] GitHub e LinkedIn reais no rodapé

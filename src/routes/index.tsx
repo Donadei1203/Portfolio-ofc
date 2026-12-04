@@ -22,6 +22,7 @@ const nav = [
   ["Sobre", "#sobre"],
   ["Projetos", "#projetos"],
   ["Stack", "#tecnologias"],
+  ["Habilidades", "#habilidades"],
   ["Contato", "#contato"],
 ] as const;
 
@@ -52,6 +53,21 @@ const learning = [
 ] as const;
 
 const known = ["Python", "JavaScript", "HTML", "CSS", "SQL", "MySQL", "PostgreSQL", "Angular", "TypeScript", "Vite", "Express", "Node.js", "Arduino"];
+
+const softSkills = [
+  "Boa comunicação",
+  "Trabalho em equipe",
+  "Resolução de problemas",
+  "Proatividade",
+  "Empatia",
+  "Ética profissional",
+  "Trabalhar sob pressão",
+  "Produtivo",
+] as const;
+
+const hardSkills = ["Aptidão com programação", "Exatas", "Inglês"] as const;
+
+const tools = ["Trello", "Pacote Office", "Google Notebook", "Google Coop", "Blender"] as const;
 
 const about = [
   "Tenho interesse em desenvolvimento web, programação e Internet das Coisas (IoT).",
@@ -270,8 +286,47 @@ function Index() {
           </div>
         </section>
 
+        <section id="habilidades" className="py-24">
+          <div className="reveal mb-10 flex items-end justify-between">
+            <h2 className="text-4xl font-medium tracking-tight sm:text-6xl">Habilidades</h2>
+            <p className="font-mono text-xs text-muted-foreground">(04)</p>
+          </div>
+
+          <div className="grid gap-14 lg:grid-cols-2">
+            <div>
+              <p className="reveal tier">Soft skills <span className="font-mono text-xs">{softSkills.length}</span></p>
+              <ul className="reveal mt-6 border-t">
+                {softSkills.map((s, i) => (
+                  <li key={s} className="skill-row flex items-center gap-4 border-b py-4">
+                    <span className="font-mono text-xs text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
+                    <p className="text-base sm:text-lg">{s}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div>
+              <p className="reveal tier">Hard skills <span className="font-mono text-xs">{hardSkills.length + 1}</span></p>
+              <div className="reveal mt-6 grid gap-px overflow-hidden rounded-lg border bg-border sm:grid-cols-3">
+                {hardSkills.map((h, i) => (
+                  <div key={h} className="tech bg-background p-5">
+                    <p className="font-mono text-xs text-muted-foreground">0{i + 1}</p>
+                    <h3 className="mt-8 text-lg font-medium">{h}</h3>
+                  </div>
+                ))}
+                <div className="tech bg-background p-5 sm:col-span-3">
+                  <p className="font-mono text-xs text-muted-foreground">softwares</p>
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {tools.map((t) => <span key={t} className="tag">{t}</span>)}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <footer id="contato" className="border-t pt-24">
-          <p className="reveal font-mono text-xs text-muted-foreground">(04) Contato</p>
+          <p className="reveal font-mono text-xs text-muted-foreground">(05) Contato</p>
           <a href="mailto:gu1203.doman@gmail.com" className="reveal group mt-6 block text-[11vw] font-medium leading-none tracking-tighter sm:text-8xl">
             Vamos <span className="text-primary transition group-hover:italic">conversar?</span>
           </a>
