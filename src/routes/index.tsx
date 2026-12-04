@@ -42,8 +42,8 @@ const techs = [
 
 const contacts = [
   ["E-mail", "mailto:gu1203.doman@gmail.com"],
-  ["GitHub", "https://github.com/"],
-  ["LinkedIn", "https://linkedin.com/"],
+  ["GitHub", "https://github.com/Donadei1203"],
+  ["LinkedIn", "www.linkedin.com/in/gustavo-d-8083053b0"],
 ] as const;
 
 const marquee = ["HTML", "CSS", "JavaScript", "TypeScript", "React", "SQL", "MySQL", "PostgreSQL", "Resolução de problemas"];
