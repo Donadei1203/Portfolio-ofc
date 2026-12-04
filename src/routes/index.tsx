@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, ArrowUp } from "lucide-react";
-import danielCaesarImage from "../assets/daniel-caesar.webp.asset.json";
-import aapmImage from "../assets/aapm-gerenciamento.png.asset.json";
-import pulsePcImage from "../assets/pulsepc-monitor.png.asset.json";
+import danielCaesarImage from "../assets/DanielC.png";
+import aapmImage from "../assets/aapm.png";
+import pulsePcImage from "../assets/pulsepc.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,9 +26,9 @@ const nav = [
 ] as const;
 
 const projects = [
-  { n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026", href: "https://donadei1203.github.io/DC/", image: danielCaesarImage.url },
-  { n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026", href: "#projetos", image: aapmImage.url },
-  { n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026", href: "#projetos", image: pulsePcImage.url },
+  { n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026", href: "https://donadei1203.github.io/DC/", image: danielCaesarImage },
+  { n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026", href: "#projetos", image: aapmImage },
+  { n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026", href: "#projetos", image: pulsePcImage },
 ] as const;
 
 const techs = [
