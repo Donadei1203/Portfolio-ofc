@@ -17,24 +17,23 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "daniel-caesar", n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026",
+    slug: "daniel-caesar", n: "01", title: "Daniel Caesar", desc: "Site feito para apresentar o curso no Workshop do SENAI.", tags: "Site musical", year: "2026",
     href: "https://donadei1203.github.io/DC/", image: danielCaesarAsset.url,
-    // Initial editorial drafts; confirm personal challenges with the portfolio owner.
-    problem: "Reunir informações sobre Daniel Caesar e seus álbuns em uma página dedicada ao artista.",
-    challenge: "Organizar textos e imagens para que o conteúdo musical seja fácil de explorar em diferentes tamanhos de tela.",
-    result: "Uma página musical publicada no GitHub Pages, com apresentação do artista e de seus álbuns.",
+    problem: "Eu precisava de um site para apresentar no Workshop do SENAI, porque fui selecionado para falar sobre o curso.",
+    challenge: "Transformar o conteúdo do curso em uma página que sustentasse uma apresentação: texto e imagem do artista organizados de um jeito que funcionasse na tela projetada e no celular de quem fosse abrir depois.",
+    result: "Uma página publicada no GitHub Pages, com o artista e seus álbuns, que serviu de apoio para a apresentação no Workshop do SENAI.",
   },
   {
     slug: "aapm", n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026",
     href: "https://github.com/Donadei1203/TCC_AAPM26.git", image: aapmAsset.url,
-    problem: "Gerenciar afiliados, camisetas, patrimônios e armários da AAPM em um único sistema.",
-    challenge: "Organizar essas diferentes áreas de gestão e seus dados em uma estrutura coerente, com telas para cada necessidade.",
-    result: "Um projeto de gerenciamento para a AAPM, reunindo essas quatro áreas, com uma tela de acesso apresentada na captura.",
+    problem: "A AAPM precisava de um sistema virtual que gerenciasse seus recursos. Até então, tudo era controlado em planilhas e em folhas de papel.",
+    challenge: "Tirar o controle do papel e das planilhas e reunir afiliados, camisetas, patrimônios e armários em um sistema só, com uma tela de acesso e uma área para cada recurso.",
+    result: "Um sistema de gestão com as quatro áreas reunidas, no lugar das planilhas e das folhas, desenvolvido como projeto da AAPM.",
   },
   {
-    slug: "pulsepc", n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026",
+    slug: "pulsepc", n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real: processador, memória e armazenamento, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026",
     image: pulsePcAsset.url,
-    problem: "Acompanhar a utilização dos recursos do computador e disponibilizar essas informações também em um aplicativo mobile.",
+    problem: "Eu precisava de um aplicativo para monitorar o desempenho do meu computador em todos os aspectos: processador, memória e armazenamento.",
     challenge: "Coletar os dados de hardware em tempo real e fazer o computador se comunicar com o aplicativo mobile do mesmo projeto, mantendo as informações sincronizadas.",
     result: "Um painel que mostra CPU, RAM e armazenamento ao vivo, com acompanhamento também pelo celular.",
   },

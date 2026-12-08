@@ -6,7 +6,10 @@ import { Motion } from "../components/Motion";
 import { projects, type Project } from "../data/portfolio";
 
 export function ProjectPage({ project }: { project: Project }) {
-  const next = projects[(projects.indexOf(project) + 1) % projects.length] ?? project;
+  // Look up by slug: the loader hands over a deserialized copy on the client, so object
+  // identity (indexOf) would differ between server and client render.
+  const index = projects.findIndex((p) => p.slug === project.slug);
+  const next = projects[(index + 1) % projects.length] ?? project;
   const blocks = [
     ["Problema", "O que precisava ser resolvido", project.problem],
     ["Desafio", "O que foi difícil ao criar", project.challenge],

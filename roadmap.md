@@ -8,4 +8,4 @@
 - [x] GitHub e LinkedIn reais no rodapé
 - [x] Separar componentes, páginas e conteúdo do portfólio
 - [x] Páginas individuais de Daniel Caesar, AAPM e PulsePC com problema, desafio e resultado
-- [ ] Confirmar os relatos de problema, desafio e resultado (rascunhos baseados nas descrições; aguardando usuário)
+- [x] Relatos de problema, desafio e resultado confirmados com o dono do portfólio
