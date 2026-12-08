@@ -14,7 +14,7 @@ export function ProjectPage({ project }: { project: Project }) {
   ] as const;
 
   return (
-    <Motion>
+    <Motion key={project.slug}>
       <div id="inicio" className="mx-auto max-w-6xl px-5 sm:px-8">
         <Header />
         <section className="py-16">
@@ -22,7 +22,7 @@ export function ProjectPage({ project }: { project: Project }) {
             <ArrowLeft className="h-3 w-3" /> todos os projetos
           </Link>
           <p className="anim-up mt-10 font-mono text-xs text-primary">({project.n}) {project.tags} · {project.year}</p>
-          <h1 className="mt-4 text-[14vw] font-medium leading-[0.9] tracking-tighter sm:text-8xl lg:text-[9rem]">
+          <h1 className="project-title mt-4 font-medium leading-[0.95] sm:text-7xl lg:text-8xl">
             <span className="line"><span className="d1">{project.title}<span className="text-primary">.</span></span></span>
           </h1>
           <div className="anim-up d4 mt-10 grid gap-6 border-t pt-6 sm:grid-cols-[1fr_auto] sm:items-end">
@@ -35,8 +35,8 @@ export function ProjectPage({ project }: { project: Project }) {
               <span className="font-mono text-xs text-muted-foreground">link em breve</span>
             )}
           </div>
-          <div className="reveal shot mt-14 aspect-[16/9] overflow-hidden rounded-lg border bg-secondary">
-            <img src={project.image} alt={`Captura do projeto ${project.title}`} width={1600} height={900} className="h-full w-full object-cover" />
+          <div className="reveal shot mt-14 overflow-hidden rounded-lg border bg-secondary">
+            <img src={project.image} alt={`Captura do projeto ${project.title}`} className="block h-auto w-full" />
           </div>
         </section>
 

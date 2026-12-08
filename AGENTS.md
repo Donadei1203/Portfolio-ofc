@@ -33,3 +33,9 @@ use the editor.
 
 - This app is front-end only: a single static portfolio page. Keep it that way — no `src/server.ts`, no `src/start.ts`, no hooks, no server functions, no database, and no UI component library. Add backend or extra tooling only if the user explicitly asks for it.
 - Import downloaded project screenshots through CDN asset JSON pointers to keep binary media out of the repository.
+
+## Page organization
+
+- The owner's request for project detail pages extends the original single-page scope; keep every page front-end only.
+- Keep route registration in `src/routes`, page composition in `src/pages`, reusable presentation in `src/components`, and portfolio content in `src/data` so content and layout stay separate without replacing the existing router.
+- Remount the motion wrapper per project slug so scroll reveals initialize when navigating between project pages.

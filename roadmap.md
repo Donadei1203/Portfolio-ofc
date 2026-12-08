@@ -4,5 +4,8 @@
 - [x] Imagens dos demais projetos (AAPM e PulsePC)
 - [x] Sobre mim pessoal (17 anos, Mogi das Cruzes, infância com tecnologia) + stack com níveis
 - [x] Soft skills e hard skills
-- [ ] Links do AAPM e do PulsePC (usuário ainda não passou)
-- [ ] GitHub e LinkedIn reais no rodapé
+- [ ] Link público do PulsePC (aguardando usuário; AAPM já tem repositório)
+- [x] GitHub e LinkedIn reais no rodapé
+- [x] Separar componentes, páginas e conteúdo do portfólio
+- [x] Páginas individuais de Daniel Caesar, AAPM e PulsePC com problema, desafio e resultado
+- [ ] Confirmar os relatos de problema, desafio e resultado (rascunhos baseados nas descrições; aguardando usuário)

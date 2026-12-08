@@ -1,6 +1,6 @@
-import danielCaesarImage from "../assets/DanielC.png";
-import aapmImage from "../assets/aapm.png";
-import pulsePcImage from "../assets/pulsepc.png";
+import danielCaesarAsset from "../assets/daniel-caesar.webp.asset.json";
+import aapmAsset from "../assets/aapm-gerenciamento.png.asset.json";
+import pulsePcAsset from "../assets/pulsepc-monitor.png.asset.json";
 
 export const nav = [
   ["Sobre", "/#sobre"],
@@ -18,22 +18,23 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "daniel-caesar", n: "01", title: "Daniel Caesar", desc: "Um percurso pela música e pelos álbuns do artista.", tags: "Site musical", year: "2026",
-    href: "https://donadei1203.github.io/DC/", image: danielCaesarImage,
-    problem: "Queria reunir em um só lugar a trajetória, os álbuns e a estética do Daniel Caesar, algo que normalmente fica espalhado entre plataformas de streaming e redes sociais.",
-    challenge: "Organizar bastante conteúdo (discografia, imagens, textos) de forma navegável e fazer a página funcionar bem no computador e no celular usando só HTML, CSS e JavaScript.",
-    result: "Um site publicado no GitHub Pages que apresenta o artista de forma visual e direta, e que me ajudou a praticar estrutura de páginas, layout responsivo e publicação.",
+    href: "https://donadei1203.github.io/DC/", image: danielCaesarAsset.url,
+    // Initial editorial drafts; confirm personal challenges with the portfolio owner.
+    problem: "Reunir informações sobre Daniel Caesar e seus álbuns em uma página dedicada ao artista.",
+    challenge: "Organizar textos e imagens para que o conteúdo musical seja fácil de explorar em diferentes tamanhos de tela.",
+    result: "Uma página musical publicada no GitHub Pages, com apresentação do artista e de seus álbuns.",
   },
   {
     slug: "aapm", n: "02", title: "AAPM", desc: "Afiliados, camisetas, patrimônios e armários em um só lugar.", tags: "Sistema de gestão", year: "2026",
-    href: "https://github.com/Donadei1203/TCC_AAPM26.git", image: aapmImage,
-    problem: "A AAPM controlava afiliados, venda de camisetas, patrimônio e aluguel de armários de forma manual, o que gerava retrabalho e informações desencontradas.",
-    challenge: "Modelar um banco de dados que relacionasse afiliados, camisetas, patrimônios e armários sem duplicar informação, e criar telas simples para quem não é da área de tecnologia.",
-    result: "Um sistema de gestão (TCC) com login e cadastros centralizados, em que os dados ficam organizados no banco e qualquer consulta é feita em poucos cliques.",
+    href: "https://github.com/Donadei1203/TCC_AAPM26.git", image: aapmAsset.url,
+    problem: "Gerenciar afiliados, camisetas, patrimônios e armários da AAPM em um único sistema.",
+    challenge: "Organizar essas diferentes áreas de gestão e seus dados em uma estrutura coerente, com telas para cada necessidade.",
+    result: "Um projeto de gerenciamento para a AAPM, reunindo essas quatro áreas, com uma tela de acesso apresentada na captura.",
   },
   {
     slug: "pulsepc", n: "03", title: "PulsePC", desc: "Desempenho do computador em tempo real, do desktop ao app mobile.", tags: "Monitoramento · Mobile", year: "2026",
-    image: pulsePcImage,
-    problem: "Acompanhar o uso de processador, memória e armazenamento normalmente exige abrir ferramentas diferentes, e não dá para ver isso longe do computador.",
+    image: pulsePcAsset.url,
+    problem: "Acompanhar a utilização dos recursos do computador e disponibilizar essas informações também em um aplicativo mobile.",
     challenge: "Coletar os dados de hardware em tempo real e fazer o computador se comunicar com o aplicativo mobile do mesmo projeto, mantendo as informações sincronizadas.",
     result: "Um painel que mostra CPU, RAM e armazenamento ao vivo, com acompanhamento também pelo celular.",
   },

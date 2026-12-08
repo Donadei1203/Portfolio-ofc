@@ -12,4 +12,12 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each(["daniel-caesar", "aapm", "pulsepc"])("matches the project page for %s", (slug) => {
+    const router = createRouter({ routeTree });
+    const match = router.matchRoutes(`/projetos/${slug}`).at(-1);
+
+    expect(match?.routeId).toBe("/projetos/$slug");
+    expect(match?.params).toMatchObject({ slug });
+  });
 });
