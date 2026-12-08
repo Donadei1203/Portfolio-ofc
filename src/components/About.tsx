@@ -1,6 +1,6 @@
 
 import { about, facts } from "../data/portfolio";
-import profileImage from "../assets/fotodeperfil.png";
+import profileImage from "../assets/fotodeperfil.jpg";
 
 export function About() {
   return (
